@@ -1,37 +1,79 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Card advisor: privacy policy</title>
-<style>body{margin:0;background:#F3F3F1;color:#101012;font:16px/24px system-ui,-apple-system,'Segoe UI',sans-serif}main{max-width:640px;margin:0 auto;padding:64px 24px}h1{font-size:32px;line-height:40px;letter-spacing:-.8px;margin:0 0 16px}h2{font-size:20px;line-height:28px;margin:32px 0 8px}p,li{color:#3C3C42}a{color:#101012}ul{padding-left:20px}</style>
-</head>
-<body>
-<main>
-<h1>Privacy policy</h1>
-<p>Last updated 28 December 2026.</p>
-<p>Card advisor has no server and no account with us. What it reads stays on your phone, except for the three cases listed under "What leaves the phone".</p>
-<h2>What it reads</h2>
-<ul>
-<li><strong>Bank SMS messages.</strong> Read on the phone to list cards, purchases and bills. Personal chats and OTPs are skipped.</li>
-<li><strong>Gmail, if you connect it.</strong> Access is read-only. The app cannot send, change or delete email. It opens only card statement emails from banks, reads them in memory on the phone, and keeps the figures (dates, amounts, fees), not the email or its attachment.</li>
-<li><strong>Your name and date of birth, if you give them.</strong> Used only to open password-protected statements. Kept in the phone's secure storage and never put in a backup.</li>
-</ul>
-<h2>What it never keeps</h2>
-<p>Full card numbers, expiry dates, CVVs, PINs and OTPs. A card is known by its bank and last four digits.</p>
-<h2>What leaves the phone</h2>
-<ul>
-<li><strong>Live offers and shop tips, if turned on:</strong> the shop's name is sent to a web search to look for current offers.</li>
-<li><strong>The assistant, if turned on:</strong> your question, card names, card terms and totals are sent to Anthropic to be answered, using your own API key. Message text and card digits are not sent.</li>
-<li><strong>Card catalogue updates:</strong> the app downloads a list of public card terms. Nothing about you is sent.</li>
-</ul>
-<h2>Google user data</h2>
-<p>Data read from Gmail is used only to show you your own card bills, fees and purchases inside the app. It is not shared, sold, used for advertising, or sent to any server.</p>
-<h2>Your control</h2>
-<p>You can disconnect Gmail in Settings, which hands the permission back to Google, and choose whether to keep or delete what statements added. "Delete everything" in Settings empties the app.</p>
-<h2>Contact</h2>
-<p>Use the support email shown on Google's sign-in screen when you connect Gmail.</p>
-<p><a href="index.html">Back to Card advisor</a></p>
-</main>
-</body>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>%SITE_NAME%: privacy policy</title>
+    <meta name="description" content="What %SITE_NAME% reads, what it never keeps, and the three things that can leave the phone." />
+    <meta name="theme-color" content="#F3F3F1" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09090A" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="canonical" href="%SITE_URL%privacy.html" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <!--
+      The policy below is plain HTML on purpose: it reads without scripts, and
+      Google's sign-in consent screen links to this exact address. Change its
+      wording only when the policy itself changes, and update the date with it.
+    -->
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-primary focus:px-5 focus:py-3 focus:text-sm focus:font-medium focus:text-primary-foreground"
+      >Skip to content</a
+    >
+    <header class="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-4 px-6 sm:px-8">
+      <a href="./" class="inline-flex h-11 shrink-0 items-center gap-2 text-base font-semibold tracking-[-0.02em] whitespace-nowrap sm:gap-2.5">
+        <svg viewBox="0 0 32 32" class="size-7" aria-hidden="true">
+          <rect x="7" y="5" width="20" height="14" rx="3.5" transform="rotate(-8 17 12)" fill="#8c2b4d" />
+          <rect x="4" y="12" width="24" height="16" rx="4" class="fill-foreground" />
+        </svg>
+        %SITE_NAME%
+      </a>
+      <button
+        type="button"
+        data-theme-toggle
+        aria-label="Switch between light and dark theme"
+        class="inline-flex size-11 cursor-pointer items-center justify-center rounded-full transition-colors duration-200 hover:bg-muted"
+      >
+        <svg class="size-5 dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" />
+        </svg>
+        <svg class="hidden size-5 dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+        </svg>
+      </button>
+    </header>
+
+    <main id="main" class="mx-auto w-full max-w-6xl px-6 pt-12 pb-24 sm:px-8 sm:pt-20">
+      <article class="policy mx-auto max-w-2xl rounded-2xl bg-card p-6 shadow-rest sm:p-12">
+        <h1>Privacy policy</h1>
+        <p class="policy-date">Last updated 28 December 2026.</p>
+        <p>%SITE_NAME% has no server and no account with us. What it reads stays on your phone, except for the three cases listed under "What leaves the phone".</p>
+        <h2>What it reads</h2>
+        <ul>
+          <li><strong>Bank SMS messages.</strong> Read on the phone to list cards, purchases and bills. Personal chats and OTPs are skipped.</li>
+          <li><strong>Gmail, if you connect it.</strong> Access is read-only. The app cannot send, change or delete email. It opens only card statement emails from banks, reads them in memory on the phone, and keeps the figures (dates, amounts, fees), not the email or its attachment.</li>
+          <li><strong>Your name and date of birth, if you give them.</strong> Used only to open password-protected statements. Kept in the phone's secure storage and never put in a backup.</li>
+        </ul>
+        <h2>What it never keeps</h2>
+        <p>Full card numbers, expiry dates, CVVs, PINs and OTPs. A card is known by its bank and last four digits.</p>
+        <h2>What leaves the phone</h2>
+        <ul>
+          <li><strong>Live offers and shop tips, if turned on:</strong> the shop's name is sent to a web search to look for current offers.</li>
+          <li><strong>The assistant, if turned on:</strong> your question, card names, card terms and totals are sent to Anthropic to be answered, using your own API key. Message text and card digits are not sent.</li>
+          <li><strong>Card catalogue updates:</strong> the app downloads a list of public card terms. Nothing about you is sent.</li>
+        </ul>
+        <h2>Google user data</h2>
+        <p>Data read from Gmail is used only to show you your own card bills, fees and purchases inside the app. It is not shared, sold, used for advertising, or sent to any server.</p>
+        <h2>Your control</h2>
+        <p>You can disconnect Gmail in Settings, which hands the permission back to Google, and choose whether to keep or delete what statements added. "Delete everything" in Settings empties the app.</p>
+        <h2>Contact</h2>
+        <p>Use the support email shown on Google's sign-in screen when you connect Gmail.</p>
+        <p class="policy-back"><a href="./">Back to %SITE_NAME%</a></p>
+      </article>
+    </main>
+    <script type="module" src="/src/privacy.ts"></script>
+  </body>
 </html>

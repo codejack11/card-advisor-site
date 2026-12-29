@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    .back { fill: #8c2b4d }
+    .front { fill: #101012 }
+    @media (prefers-color-scheme: dark) { .front { fill: #f4f4f6 } }
+  </style>
+  <rect class="back" x="7" y="5" width="20" height="14" rx="3.5" transform="rotate(-8 17 12)" />
+  <rect class="front" x="4" y="12" width="24" height="16" rx="4" />
+</svg>
