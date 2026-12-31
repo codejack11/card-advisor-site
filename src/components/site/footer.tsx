@@ -13,13 +13,19 @@ export function Footer() {
         <div className="grid gap-10 md:grid-cols-2">
           <div className="flex flex-col items-start gap-3">
             <Logo href="#top" />
-            <p className="max-w-sm text-sm text-muted-foreground">
-              A personal project. Version {site.version}, {site.versionDate}.
-            </p>
             <p className="max-w-sm text-sm text-muted-foreground">This site sets no cookies and loads nothing from other sites.</p>
-            <a href="privacy.html" className={`inline-flex h-11 items-center text-sm font-medium ${link}`}>
-              Privacy policy
-            </a>
+            <ul className="flex flex-col">
+              <li>
+                <a href="privacy.html" className={`inline-flex h-11 items-center text-sm font-medium ${link}`}>
+                  Privacy policy
+                </a>
+              </li>
+              <li>
+                <a href={site.sourceUrl} rel="noopener" className={`inline-flex h-11 items-center text-sm font-medium ${link}`}>
+                  Source code and issue reports on GitHub
+                </a>
+              </li>
+            </ul>
           </div>
           <div id="credits" className="flex flex-col gap-3">
             <h2 className="text-xs font-medium tracking-[0.14em] text-muted-foreground uppercase">Credits</h2>

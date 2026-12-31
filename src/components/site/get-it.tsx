@@ -1,8 +1,7 @@
-import { DownloadIcon, InfoIcon } from 'lucide-react'
+import { DownloadIcon } from 'lucide-react'
 import type { ReactNode } from 'react'
 import { Reveal } from '@/components/site/reveal'
 import { Section } from '@/components/site/section'
-import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
 import { ButtonLink } from '@/components/ui/button'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Separator } from '@/components/ui/separator'
@@ -10,8 +9,7 @@ import { site } from '@/site.config'
 
 const facts = [
   { label: 'Needs', value: site.minAndroid },
-  { label: 'Version', value: `${site.version}, ${site.versionDate}` },
-  { label: 'Size', value: site.apkSize },
+  { label: 'Size', value: `About ${site.apkSize}` },
   { label: 'Play Store', value: 'Not listed' },
 ]
 
@@ -20,7 +18,7 @@ const steps: { title: string; body: ReactNode }[] = [
     title: 'Put the file on the phone',
     body: (
       <>
-        Get <Mono>{site.apkFileName}</Mono> onto the phone and tap it in Files.
+        Download <Mono>{site.apkFileName}</Mono> on the phone, or copy it there from a computer, and tap it in Files.
       </>
     ),
   },
@@ -76,19 +74,22 @@ export function GetIt() {
                   </div>
                 ))}
               </dl>
-              <div>
-                {site.downloadUrl ? (
-                  <ButtonLink size="pill-lg" className="w-full" href={site.downloadUrl}>
-                    <DownloadIcon data-icon="inline-start" />
-                    Download {site.apkFileName}
-                  </ButtonLink>
-                ) : (
-                  <Alert role="note">
-                    <InfoIcon />
-                    <AlertTitle>The download is not public yet</AlertTitle>
-                    <AlertDescription>The app file is not on this site yet. The steps here show what installing it involves.</AlertDescription>
-                  </Alert>
-                )}
+              <div className="flex flex-col gap-4">
+                <ButtonLink size="pill-lg" className="w-full" href={site.downloadUrl}>
+                  <DownloadIcon data-icon="inline-start" />
+                  Download {site.apkFileName}
+                </ButtonLink>
+                <p className="text-sm text-muted-foreground">
+                  The newest version, from the app’s releases on GitHub. Already have {site.formerName}? {site.name} installs over it
+                  and keeps your data.
+                </p>
+                <a
+                  href={site.sourceUrl}
+                  rel="noopener"
+                  className="inline-flex h-11 items-center self-start text-sm font-medium underline decoration-border underline-offset-4 transition-colors hover:decoration-foreground"
+                >
+                  Source code and issue reports on GitHub
+                </a>
               </div>
             </CardContent>
           </Card>

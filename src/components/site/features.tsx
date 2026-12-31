@@ -51,15 +51,9 @@ export function Features() {
         >
           <Peek>
             <PeekPhone screen={screens.offers} />
-            <img
-              src={screens.tip.light}
-              alt={screens.tip.alt}
-              width={390}
-              height={320}
-              loading="lazy"
-              decoding="async"
-              className="absolute bottom-6 left-1/2 w-[17rem] max-w-[88%] -translate-x-1/2 rounded-3xl shadow-float transition-transform duration-500 ease-out-soft group-hover/feature:-translate-y-2"
-            />
+            <div className="tip absolute bottom-6 left-1/2 w-[17rem] max-w-[88%] -translate-x-1/2 shadow-float transition-transform duration-500 ease-out-soft group-hover/feature:-translate-y-2">
+              <img src={screens.tip.light} alt={screens.tip.alt} width={354} height={240} loading="lazy" decoding="async" />
+            </div>
           </Peek>
         </Feature>
 

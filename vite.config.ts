@@ -16,6 +16,7 @@ const bootScript = `(function(){var d=document.documentElement;d.classList.add('
 function siteHtml(): Plugin {
   const values: Record<string, string> = {
     SITE_NAME: site.name,
+    SITE_FORMER_NAME: site.formerName,
     SITE_TAGLINE: site.tagline,
     SITE_DESCRIPTION: site.description,
     SITE_URL: site.origin + site.base,

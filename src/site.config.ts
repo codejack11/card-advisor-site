@@ -5,24 +5,23 @@
  */
 export const site = {
   /** The product name. Used by both pages, their titles and the privacy policy. */
-  name: 'Card advisor',
+  name: 'Tapright',
+  /** What the app was called until December 2026. The privacy policy and the update note say so. */
+  formerName: 'Card advisor',
 
   tagline: 'The right card, every time you pay.',
   description:
     'An Android app for India that reads your bank messages on the phone, builds your wallet from them, and names the best card for each purchase.',
 
-  version: '2.1',
-  versionDate: '29 December 2026',
   minAndroid: 'Android 10 or newer',
-  apkFileName: 'card-advisor.apk',
+  apkFileName: 'tapright.apk',
   apkSize: '14 MB',
   cardsInCatalogue: 282,
 
-  /**
-   * Public address of the app file. Leave as null until the file is somewhere
-   * visitors can reach: the section then says so instead of showing a button.
-   */
-  downloadUrl: null as string | null,
+  /** The app file. This address always serves the newest release, so no version is written on the site. */
+  downloadUrl: 'https://github.com/codejack11/tapright/releases/latest/download/tapright.apk',
+  /** The app's source code and issue tracker. */
+  sourceUrl: 'https://github.com/codejack11/tapright',
 
   /** Where the site is served. `base` must match the repository name. */
   origin: 'https://codejack11.github.io',

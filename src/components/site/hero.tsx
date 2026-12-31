@@ -8,7 +8,7 @@ import { screens } from '@/lib/screens'
 import { site } from '@/site.config'
 
 const facts = [
-  { icon: ShieldIcon, text: 'No server and no account' },
+  { icon: ShieldIcon, text: 'No account, and nothing of yours kept on a server' },
   { icon: CheckIcon, text: 'Messages are read on the phone' },
   { icon: SmartphoneIcon, text: site.minAndroid },
 ]

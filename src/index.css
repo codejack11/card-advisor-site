@@ -229,6 +229,20 @@
     object-fit: cover;
   }
 
+  /* A shop tip, cut from a notification. The padding is the notification's own colour. */
+  .tip {
+    overflow: hidden;
+    padding: 0.75rem 0.25rem 0.25rem;
+    border-radius: 1.5rem;
+    background: #e8e7ef;
+  }
+
+  .tip img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
   /* A card face, as the app draws it. */
   .face {
     position: relative;

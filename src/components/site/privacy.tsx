@@ -22,6 +22,10 @@ const leaves = [
     title: 'Catalogue updates',
     body: 'The app downloads a list of public card terms. Nothing about you is sent.',
   },
+  {
+    title: 'A statement report',
+    body: 'Only when you tap Send report, for a statement the app could not read. You see the whole report first. Every digit in it is replaced by 0 and every word by x’s, apart from standard statement labels, and the statement itself is never sent.',
+  },
 ]
 
 export function Privacy() {
@@ -30,7 +34,7 @@ export function Privacy() {
       id="privacy"
       label="Privacy"
       title="What it reads stays on the phone"
-      lead="There is no server and no account. Three things can leave the phone, and each one is a setting."
+      lead="There is no account, and nothing you have is kept on a server. Four things can leave the phone: three are settings, and one is a button you tap."
     >
       <div className="mt-12 grid gap-6 lg:grid-cols-5">
         <div className="flex flex-col gap-6 lg:col-span-2">
@@ -86,7 +90,7 @@ export function Privacy() {
               <CardTitle role="heading" aria-level={3} className="pt-4">
                 What can leave the phone
               </CardTitle>
-              <CardDescription>Three things, and nothing else.</CardDescription>
+              <CardDescription>Four things, and nothing else.</CardDescription>
             </CardHeader>
             <CardContent className="flex flex-1 flex-col">
               <ol className="flex flex-col">

@@ -1,10 +1,10 @@
-# Card advisor website
+# Tapright website
 
-The public website for Card advisor, an Android app for India that reads your bank messages on the phone, builds your wallet from them, and names the best card for each purchase.
+The public website for [Tapright](https://github.com/codejack11/tapright), an Android app for India that reads your bank messages on the phone, builds your wallet from them, and names the best card for each purchase.
 
 Live at https://codejack11.github.io/card-advisor-site/
 
-Two pages: the home page and the privacy policy. The privacy policy must stay at `/card-advisor-site/privacy.html`, because Google's sign-in consent screen for the app links to that address.
+Two pages: the home page and the privacy policy. The privacy policy must stay at `/card-advisor-site/privacy.html`, because Google's sign-in consent screen for the app links to that address. The repository keeps the app's earlier name, Card advisor, for the same reason: renaming it would change that address.
 
 ## Run it
 
@@ -32,7 +32,7 @@ Pushing to `main` runs `.github/workflows/pages.yml`, which builds the site and 
 
 | To change | Edit |
 | --- | --- |
-| The product name, version, app size, download link | `src/site.config.ts` |
+| The product name, app size, download link, source link | `src/site.config.ts` |
 | The home page's sections and wording | `src/components/site/` |
 | The privacy policy | `privacy.html` (plain HTML; update its date with it) |
 | Colours, type scale, shadows, motion | `src/index.css` |

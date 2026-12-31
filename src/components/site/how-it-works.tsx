@@ -9,12 +9,12 @@ const steps = [
   {
     title: 'It reads your bank messages',
     body: 'Your cards, purchases, refunds and bills are picked out of your bank SMS, on the phone. Only bank senders are read. Personal chats and OTPs are skipped.',
-    screen: screens.readMessages,
+    screen: screens.cardsFound,
   },
   {
     title: 'It builds your wallet',
     body: 'The cards it finds become your wallet. You confirm them and add what a message cannot tell, such as a card’s name and limit.',
-    screen: screens.cardsFound,
+    screen: screens.checkCards,
   },
   {
     title: 'It names the best card',
