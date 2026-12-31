@@ -1,4 +1,5 @@
 import { DownloadIcon } from 'lucide-react'
+import { GithubIcon } from '@/components/site/github-icon'
 import type { ReactNode } from 'react'
 import { Reveal } from '@/components/site/reveal'
 import { Section } from '@/components/site/section'
@@ -79,17 +80,15 @@ export function GetIt() {
                   <DownloadIcon data-icon="inline-start" />
                   Download for Android
                 </ButtonLink>
+                <ButtonLink variant="outline" size="pill" className="w-full" href={site.sourceUrl} rel="noopener">
+                  <GithubIcon data-icon="inline-start" />
+                  View on GitHub
+                </ButtonLink>
                 <p className="text-sm text-muted-foreground">
                   The file is {site.apkFileName}, always the newest version, from the app’s releases on GitHub. Already have{' '}
-                  {site.formerName}? {site.name} installs over it and keeps your data.
+                  {site.formerName}? {site.name} installs over it and keeps your data. The source code and issue reports are on
+                  GitHub.
                 </p>
-                <a
-                  href={site.sourceUrl}
-                  rel="noopener"
-                  className="inline-flex h-11 items-center self-start text-sm font-medium underline decoration-border underline-offset-4 transition-colors hover:decoration-foreground"
-                >
-                  Source code and issue reports on GitHub
-                </a>
               </div>
             </CardContent>
           </Card>

@@ -1,8 +1,11 @@
 import { useEffect, useState } from 'react'
+import { GithubIcon } from '@/components/site/github-icon'
 import { Logo } from '@/components/site/logo'
 import { Container } from '@/components/site/section'
 import { ThemeToggle } from '@/components/site/theme-toggle'
 import { ButtonLink } from '@/components/ui/button'
+import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip'
+import { site } from '@/site.config'
 
 const links = [
   { href: '#how', label: 'How it works' },
@@ -39,6 +42,23 @@ export function Header() {
           ))}
         </nav>
         <div className="flex items-center gap-1">
+          <Tooltip>
+            <TooltipTrigger
+              render={
+                <ButtonLink
+                  variant="ghost"
+                  size="icon-pill"
+                  href={site.sourceUrl}
+                  rel="noopener"
+                  aria-label={`${site.name} on GitHub`}
+                  className="hidden sm:inline-flex"
+                />
+              }
+            >
+              <GithubIcon />
+            </TooltipTrigger>
+            <TooltipContent side="bottom">Source on GitHub</TooltipContent>
+          </Tooltip>
           <ThemeToggle />
           <ButtonLink size="pill" href="#get" className="px-4 sm:px-5">
             Get the app
