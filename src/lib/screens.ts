@@ -20,7 +20,7 @@ export const screens = {
   wallet: {
     light: walletLight,
     dark: walletDark,
-    alt: 'The Wallet screen: four cards stacked, a box asking “Where are you paying?”, and the rewards earned this month.',
+    alt: 'The Wallet screen: three cards stacked, a box asking “Where are you paying?”, and the rewards earned this month.',
   },
   cardsFound: {
     light: cardsFound,

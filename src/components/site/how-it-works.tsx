@@ -1,6 +1,5 @@
-import { cn } from 'cn'
 import { useEffect, useRef, useState } from 'react'
-import { Phone } from '@/components/site/phone'
+import { Phone, PhoneReel } from '@/components/site/phone'
 import { Reveal } from '@/components/site/reveal'
 import { Section } from '@/components/site/section'
 import { screens } from '@/lib/screens'
@@ -25,9 +24,12 @@ const steps = [
 
 /**
  * On a wide screen the phone stays put while the three steps scroll past, and
- * its screen changes with the step in the middle of the window. On a narrow
+ * its screen changes with the step in the middle of the window: one frame that
+ * never moves, with the screens fading inside it. On a narrow
  * screen each step carries its own phone. Nothing takes over the scroll.
  */
+const reel = steps.map((step) => step.screen)
+
 export function HowItWorks() {
   const [active, setActive] = useState(0)
   const items = useRef<(HTMLLIElement | null)[]>([])
@@ -88,20 +90,7 @@ export function HowItWorks() {
         <div className="hidden lg:block">
           <div className="sticky top-[15vh] flex h-[70vh] items-center justify-center">
             <div className="relative aspect-[410/864] h-full max-h-[40rem]">
-              {steps.map((step, index) => (
-                <div
-                  key={step.title}
-                  aria-hidden={active !== index}
-                  className={cn(
-                    'absolute inset-0 transition-[opacity,transform] duration-700 ease-out-soft',
-                    active === index ? 'opacity-100' : 'pointer-events-none scale-[0.97] opacity-0',
-                    active > index && '-translate-y-6',
-                    active < index && 'translate-y-6',
-                  )}
-                >
-                  <Phone screen={step.screen} className="h-full" />
-                </div>
-              ))}
+              <PhoneReel screens={reel} active={active} className="absolute inset-0" />
             </div>
           </div>
         </div>

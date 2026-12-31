@@ -77,11 +77,11 @@ export function GetIt() {
               <div className="flex flex-col gap-4">
                 <ButtonLink size="pill-lg" className="w-full" href={site.downloadUrl}>
                   <DownloadIcon data-icon="inline-start" />
-                  Download {site.apkFileName}
+                  Download for Android
                 </ButtonLink>
                 <p className="text-sm text-muted-foreground">
-                  The newest version, from the app’s releases on GitHub. Already have {site.formerName}? {site.name} installs over it
-                  and keeps your data.
+                  The file is {site.apkFileName}, always the newest version, from the app’s releases on GitHub. Already have{' '}
+                  {site.formerName}? {site.name} installs over it and keeps your data.
                 </p>
                 <a
                   href={site.sourceUrl}
